@@ -1,0 +1,6 @@
+{
+  "name": "دکتر کپی | فروش و تعمیر دستگاه کپی",
+  "description": "فروشگاه تخصصی دستگاه کپی رنگی و سیاه‌وسفید، قطعات یدکی، تونر اورجینال و ثبت آنلاین تعمیر در محل با نقشه تعاملی و پنل مدیریت پیشرفته.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
